@@ -6,7 +6,7 @@ Profile README for **FahryanAkbar** — clean, modern, and customizable. Replace
 
 <div align="center">
   <h1>Fahryan Akbar</h1>
-  <p>👨‍💻 Student • Web Developer • Lifelong Learner</p>
+  <p>Student • Web Developer • Lifelong Learner</p>
 
   <!-- Badges -->
 
@@ -19,15 +19,15 @@ Profile README for **FahryanAkbar** — clean, modern, and customizable. Replace
 
 ---
 
-## 👨‍🎓 About Me
+## About Me
 
 Saya Fahryan, saat ini aktif belajar dan mengembangkan proyek web sederhana menggunakan **PHP native**, **JavaScript**, dan teknologi web lainnya. Saya senang membangun solusi kecil yang berdampak nyata — dari fitur autentikasi sampai halaman portofolio.
 
-* 📚 Mahasiswa / Pelajar yang antusias terhadap pengembangan web
-* ⚙️ Fokus: Web apps, sederhana tapi fungsional
-* 🎯 Tujuan: Terus belajar, berkolaborasi, dan berbagi lewat kode
+* Mahasiswa / Pelajar yang antusias terhadap pengembangan web
+* Fokus: Web apps, sederhana tapi fungsional
+* Tujuan: Terus belajar, berkolaborasi, dan berbagi lewat kode
 
-## 🚀 What I'm Working On
+## What I'm Working On
 
 * Membangun **website portofolio** dengan dashboard admin.
 * Mengerjakan fitur autentikasi: register, login, logout, dan soft-delete akun.
