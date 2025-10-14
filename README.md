@@ -45,9 +45,9 @@ Saya Fahryan, saat ini aktif belajar dan mengembangkan proyek web sederhana meng
 
 ## 📫 Contact & Socials
 
-* Email: `your.email@example.com` (ganti dengan email Anda)
+* Email: `fahryanakbar05@gmail.com`
 * GitHub: [FahryanAkbar](https://github.com/FahryanAkbar)
-* LinkedIn: `linkedin.com/in/your-profile` (opsional)
+* LinkedIn: `[linkedin.com/in/your-profile](https://www.linkedin.com/in/fahryan-akbar-49ba61326/)`
 
 ## Goals
 
