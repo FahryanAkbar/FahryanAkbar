@@ -1,5 +1,3 @@
-# Hi there 👋
-
 <!--
 Profile README for **FahryanAkbar** — clean, modern, and customizable. Replace placeholders with your real data.
 -->
