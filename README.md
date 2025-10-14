@@ -33,19 +33,17 @@ Saya Fahryan, saat ini aktif belajar dan mengembangkan proyek web sederhana meng
 * Mengerjakan fitur autentikasi: register, login, logout, dan soft-delete akun.
 * Eksperimen dengan deployment sederhana (GitHub Pages / shared hosting) untuk demo.
 
-## 🧰 Skills
+## Skills
 
 | Frontend                   | Backend                | Tools & Others        |
 | -------------------------- | ---------------------- | --------------------- |
 | HTML, CSS, Tailwind basics | PHP native, MySQL      | Git, VS Code, Postman |
 | JavaScript (ES6+)          | RESTful APIs (concept) | Figma (basic)         |
 
-## 🌟 Selected Projects
+## Selected Projects
 
 * **Portfolio Admin** — Dashboard untuk menampilkan biodata, kontak, dan project. (Fitur role: `admin` & `user`)
 * **PMW Report Web** — Laporan akhir Program Mahasiswa Wirausaha (struktur file rapi dan modular).
-
-> *Tambahkan link proyek / demo Anda di sini (GitHub repo atau live demo).*
 
 ## 📫 Contact & Socials
 
@@ -53,13 +51,13 @@ Saya Fahryan, saat ini aktif belajar dan mengembangkan proyek web sederhana meng
 * GitHub: [FahryanAkbar](https://github.com/FahryanAkbar)
 * LinkedIn: `linkedin.com/in/your-profile` (opsional)
 
-## 🎯 Goals
+## Goals
 
 1. Memperdalam pemahaman backend (PHP & MySQL).
 2. Mempelajari deployment dan CI dasar.
 3. Berkontribusi pada proyek open-source kecil.
 
-## ✨ Fun Facts
+## Fun Facts
 
 * 🇮🇩 Suka bikin catatan teknis agar materi lebih mudah dipahami.
 * 🎮 Kadang main game ringan untuk rehat sejenak.
