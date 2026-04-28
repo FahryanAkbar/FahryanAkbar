@@ -60,15 +60,3 @@ Saya Fahryan, saat ini aktif belajar dan mengembangkan proyek web sederhana meng
 * 🇮🇩 Suka bikin catatan teknis agar materi lebih mudah dipahami.
 * 🎮 Kadang main game ringan untuk rehat sejenak.
 * ☕ Produktifnya di pagi hari dengan secangkir kopi atau teh.
-
----
-
-<div align="center">
-  <p>Jika kamu ingin berkolaborasi atau ingin saya sesuaikan README ini dengan detail (nama lengkap, link proyek, email, dsb.), beri tahu saya — saya akan bantu edit cepat! 😊</p>
-</div>
-
-<!--
-Tips:
-- Ganti semua placeholder (email, linkedin, project link) sebelum dipublish.
-- Tambahkan GitHub Readme Stats atau trophy widgets jika ingin menampilkan statistik.
--->
